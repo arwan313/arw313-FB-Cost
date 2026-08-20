@@ -1,0 +1,53 @@
+/* Remove center alignment for natural reading flow */
+.sidebar-nav {
+  transition: width 0.2s ease;
+}
+
+.main-content {
+  transition: margin-left 0.2s ease;
+}
+
+/* Number input without spinners */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+/* Pill button style */
+.btn-pill {
+  border-radius: 9999px;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+/* KPI card styles */
+.kpi-card {
+  background: linear-gradient(135deg, #F5F5F0 0%, #FDFDFC 100%);
+  border: 1px solid #E6E6E1;
+}
+
+.kpi-card-accent {
+  background: linear-gradient(135deg, #1A3626 0%, #2D4A3A 100%);
+  color: white;
+}
+
+/* Status badges */
+.badge-success {
+  background-color: #DCFCE7;
+  color: #166534;
+}
+
+.badge-warning {
+  background-color: #FEF3C7;
+  color: #92400E;
+}
+
+.badge-danger {
+  background-color: #FEE2E2;
+  color: #991B1B;
+}
